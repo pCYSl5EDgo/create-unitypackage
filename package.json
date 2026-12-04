@@ -6,7 +6,8 @@
   "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc"
+    "build": "tsc",
+    "release": "ncc build src/index.ts -o dist/"
   },
   "repository": {
     "type": "git",
@@ -21,10 +22,10 @@
   "dependencies": {
     "@actions/core": "^1.11.1",
     "@types/node": "^25.2.3",
-    "unitypackage": "^1.0.8",
-    "typescript": "^5.9.3"
+    "unitypackage": "^1.0.8"
   },
   "devDependencies": {
-    "typescript": "^5.3.3"
+    "@vercel/ncc": "^0.45.0",
+    "typescript": "^5.9.3"
   }
 }
