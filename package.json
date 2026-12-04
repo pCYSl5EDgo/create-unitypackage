@@ -20,7 +20,7 @@
   "homepage": "https://github.com/pCYSl5EDgo/create-unitypackage#readme",
   "dependencies": {
     "@actions/core": "^1.9.1",
-    "@types/node": "^20.10.6",
+    "@types/node": "^25.2.3",
     "unitypackage": "^1.0.8"
   },
   "devDependencies": {
