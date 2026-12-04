@@ -6,7 +6,8 @@
   "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc"
+    "build": "tsc",
+    "release": "ncc build src/index.ts -o dist/"
   },
   "repository": {
     "type": "git",
@@ -19,11 +20,12 @@
   },
   "homepage": "https://github.com/pCYSl5EDgo/create-unitypackage#readme",
   "dependencies": {
-    "@actions/core": "^1.9.1",
-    "@types/node": "^20.10.6",
+    "@actions/core": "^1.11.1",
+    "@types/node": "^25.2.3",
     "unitypackage": "^1.0.8"
   },
   "devDependencies": {
-    "typescript": "^5.3.3"
+    "@vercel/ncc": "^0.45.0",
+    "typescript": "^5.9.3"
   }
 }
